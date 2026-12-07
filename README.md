@@ -179,7 +179,3 @@ Through this project, I explored:
 
 ---
 
-**Note:** The reported results are from this project's current experiment on the synthetic Make Moons dataset. They should not be interpreted as expected performance on unrelated real-world datasets.
-=======
-# ANN_Binary_Classification
->>>>>>> 2fa1ba1c808ed2d9b95ab8b8463a73f8c95f3c4c
