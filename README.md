@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # Artificial Neural Network for Binary Classification using Make Moons
 
 A binary classification project implementing an Artificial Neural Network (ANN) in PyTorch to classify the two interleaving moon-shaped classes generated using Scikit-learn's `make_moons` dataset.
